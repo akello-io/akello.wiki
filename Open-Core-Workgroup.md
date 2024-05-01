@@ -17,3 +17,15 @@ _TBD_
 
 ## Meeting notes
 _TBD_
+
+
+# 05/01/2024
+## Agenda
+* Kick off
+* Project structure
+* Open Source best practices
+
+## Meeting notes
+* Dockerizing Akello
+
+![image](https://github.com/akello-io/akello/assets/398292/c32693b0-9f99-4fb0-ab2a-f0205c703530)
