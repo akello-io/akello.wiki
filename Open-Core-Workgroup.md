@@ -1,5 +1,8 @@
 # 05/01/2024
 
 Agenda:
-- Review Hexagonal Architecture
-- Discuss Event Driven Architecture
+* Brief intro
+* Review Project Structure on Github
+* GraphQL & Microservices 
+* Hexagonal Architecture for Microservices
+* AI/LLM for FHIR data 
