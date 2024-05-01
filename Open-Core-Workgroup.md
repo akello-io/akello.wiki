@@ -1,3 +1,9 @@
+# 05/08/2024
+## Agenda
+* SMART on FHIR
+* FHIR Resource Design Patterns
+* Discuss FHIR implementation with Akello
+
 # 05/01/2024
 
 ## Agenda
