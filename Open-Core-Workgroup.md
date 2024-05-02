@@ -16,7 +16,8 @@ _TBD_
 * AI/LLM for FHIR data 
 
 ## Meeting notes
-_TBD_
+* Setting up new environment had a strong dependency on AWS services. @Vijay to remove dependency on AWS Cognito for local dev.
+* Had some challenges with setting up poetry on MS Windows
 
 
 # 04/10/2024
